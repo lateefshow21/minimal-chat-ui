@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chat UI</title>
+  <style>
+    body { background: #f0f2f5; height: 100vh; margin: 0; display: flex; justify-content: center; padding: 20px; }
+    .chat { width: 350px; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.1); display: flex; flex-direction: column; }
+    .messages { flex: 1; padding: 20px; }
+    .msg { margin: 10px 0; padding: 10px 15px; border-radius: 20px; max-width: 80%; }
+    .sent { background: #3498db; color: white; align-self: flex-end; }
+    .received { background: #eee; align-self: flex-start; }
+    .input { display: flex; padding: 10px; }
+    input { flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 20px; }
+    button { background: #3498db; color: white; border: none; padding: 0 15px; margin-left: 10px; border-radius: 50%; }
+  </style>
+</head>
+<body>
+  <div class="chat">
+    <div class="messages">
+      <div class="msg received">Hi!</div>
+      <div class="msg sent">Hello!</div>
+    </div>
+    <div class="input">
+      <input type="text" placeholder="Type a message...">
+      <button>Send</button>
+    </div>
+  </div>
+</body>
+</html>
